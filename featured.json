@@ -1,0 +1,72 @@
+{
+  "last_verified": "2026-12-11",
+  "settlements": [
+    {
+      "title": "Apple $250M Siri / Apple Intelligence iPhone Settlement",
+      "company": "Apple",
+      "amount": "$250M",
+      "payout": "$25 per eligible device (can rise to as much as $95, or be reduced, depending on claims filed)",
+      "category": "Tech & Electronics",
+      "eligibility": "U.S. residents who originally bought an iPhone 15 Pro, 15 Pro Max, or any iPhone 16 model (16, 16e, 16 Plus, 16 Pro, 16 Pro Max) between June 10, 2024 and March 29, 2025, for personal or business use (not resale).",
+      "proof": "Name, address and phone, plus the iPhone serial number (or your Apple Account email and the device's phone number). Check your email for a Claim ID and PIN.",
+      "claim_deadline": "2026-12-21",
+      "final_hearing": "2027-02-24",
+      "case_name": "Landsheft, et al. v. Apple Inc. (federal court, San Jose, CA)",
+      "claim_url": "https://smartphoneaisettlement.com/",
+      "source_url": "https://www.cbsnews.com/atlanta/news/apple-settlement-iphone-siri-claim/",
+      "source": "Verified (CBS News, Axios, Tom's Guide)",
+      "notes": "One payment per eligible device; file a separate claim for each phone. Payments aren't expected until after the Feb 24, 2027 final approval hearing. Apple denies wrongdoing.",
+      "match_terms": ["apple", "iphone", "siri"],
+      "dedupe_keywords": ["apple", "250"]
+    },
+    {
+      "title": "Visa & Mastercard $167.5M Non-Bank ATM Surcharge Settlement",
+      "company": "Visa, Mastercard",
+      "amount": "$167.5M",
+      "payout": "Pro-rata share based on how many qualifying surcharged withdrawals you report. Amount TBD.",
+      "category": "Banking & Finance",
+      "eligibility": "Anyone who paid a surcharge, not fully reimbursed by their bank, to withdraw cash at an independent (non-bank) ATM, such as at a gas station, convenience store or bar, between Oct 24, 2007 and Aug 14, 2026.",
+      "proof": "None required to file. You state under oath that you paid an unreimbursed fee and estimate how many times. The administrator may later ask for bank statements.",
+      "claim_deadline": "2027-02-10",
+      "final_hearing": "2027-02-17",
+      "case_name": "Burke v. Visa Inc. (D.D.C., No. 1:11-cv-01882)",
+      "claim_url": "https://nonbankatmsurchargesettlement.com/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/167-5m-visa-mastercard-non-bank-atm-class-action-settlement/",
+      "source": "Verified (Top Class Actions, CNBC, ClassAction.org)",
+      "notes": "Opt-out / objection deadline is Dec 11, 2026. You do NOT need to opt out to claim, and opting out gives up your share. This is a different case from the older $197.5M ATM settlement. Administrator phone: 866-893-1052. If approved with no appeals, payments are expected roughly mid-to-late 2027.",
+      "match_terms": ["visa", "mastercard", "atm", "bank"],
+      "dedupe_keywords": ["atm", "167"]
+    },
+    {
+      "title": "Visa & Mastercard $5.54B Merchant Interchange Fee Settlement (BUSINESSES ONLY, CLAIMS CLOSED)",
+      "company": "Visa, Mastercard",
+      "amount": "$5.54B",
+      "payout": "Based on the interchange fees each merchant paid. Only merchants who filed a valid claim are paid; initial partial payments were issued and a second round was slated for September 2026.",
+      "category": "Banking & Finance",
+      "eligibility": "U.S. merchants that accepted Visa- and/or Mastercard-branded cards between Jan 1, 2004 and Jan 25, 2019. This settlement is for businesses, not consumers.",
+      "proof": "Merchant details and card-acceptance data, filed through the merchant portal.",
+      "claim_deadline": "2025-02-04",
+      "claim_url": "https://www.paymentcardsettlement.com/",
+      "source_url": "https://frsco.knowledgeowl.com/help/pcif-settlement-summary",
+      "source": "Verified (official settlement summary, Dec 2026)",
+      "notes": "The claim filing deadline passed on Feb 4, 2025 and new claims are not being accepted (late claims are not guaranteed consideration). If you filed, check status via the merchant portal on the official site. Beware of third-party 'claim filing' services; you never need to pay to file.",
+      "match_terms": ["visa", "mastercard", "merchant"],
+      "dedupe_keywords": ["interchange"]
+    },
+    {
+      "title": "Visa & Mastercard $197.5M ATM Fee Settlement (bank ATMs, CLAIMS CLOSED)",
+      "company": "Visa, Mastercard, JPMorgan, Wells Fargo, Bank of America",
+      "amount": "$197.5M",
+      "payout": "Digital payments began April 6, 2026 for approved claimants.",
+      "category": "Banking & Finance",
+      "eligibility": "People who paid an unreimbursed ATM access fee to JPMorgan, Wells Fargo, Bank of America or other Visa/Mastercard ATM-network banks (Oct 2007 to July 2024).",
+      "claim_deadline": "2025-01-22",
+      "claim_url": "https://www.atmclassaction.com/",
+      "source_url": "https://topclassactions.com/lawsuit-settlements/closed-settlements/197-5m-atm-fees-class-action-settlement/",
+      "source": "Verified (Top Class Actions, Yahoo Finance fact check)",
+      "notes": "Closed. Don't confuse with the open $167.5M non-bank ATM settlement above.",
+      "match_terms": ["visa", "mastercard", "atm", "chase", "wells fargo", "bank of america"],
+      "dedupe_keywords": ["atm", "197"]
+    }
+  ]
+}
