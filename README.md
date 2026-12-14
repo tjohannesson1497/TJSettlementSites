@@ -1,7 +1,7 @@
 # 💸 Settlement Scout
 
 A free Streamlit app that finds class-action settlements you may be able to claim.
-It combines a hand-verified list (`data/featured.json`) with free public RSS feeds,
+It combines a hand-verified list (`featured.json`) with free public RSS feeds,
 then filters and ranks everything against your profile.
 
 ## Deploy (free) on Streamlit Community Cloud
@@ -28,22 +28,22 @@ streamlit run app.py
 | Path | Purpose |
 |------|---------|
 | `app.py` | The Streamlit UI |
-| `data/featured.json` | Hand-verified settlements (Apple iPhone, Visa/Mastercard ATM, etc.). **Edit this to add your own.** |
-| `src/sources.py` | RSS feeds (`DEFAULT_FEEDS`) and merge/dedupe logic |
-| `src/parse.py` | Deadline / amount / company / category extraction |
-| `src/match.py` | Profile matching (keywords, transparent, no black box) |
-| `src/enrich.py` | "🔎 Look up" button: reads a listing page; uses Claude if a key is set |
-| `tests/` | `pytest` unit tests |
+| `featured.json` | Hand-verified settlements (Apple iPhone, Visa/Mastercard ATM, etc.). **Edit this to add your own.** |
+| `sources.py` | RSS feeds (`DEFAULT_FEEDS`) and merge/dedupe logic |
+| `parse.py` | Deadline / amount / company / category extraction |
+| `match.py` | Profile matching (keywords, transparent, no black box) |
+| `enrich.py` | "🔎 Look up" button: reads a listing page; uses Claude if a key is set |
+| `test_parse.py` | `pytest` unit tests |
 
 ## Adding sources
 
 Paste any RSS feed URL into the sidebar's **Add feeds** box, or add it to
-`DEFAULT_FEEDS` in `src/sources.py`. A feed that fails is skipped and shown in the
+`DEFAULT_FEEDS` in `sources.py`. A feed that fails is skipped and shown in the
 **Sources & status** tab; it never breaks the app.
 
 ## Keeping the verified list fresh
 
-Settlement deadlines change and cases close. Update `data/featured.json`
+Settlement deadlines change and cases close. Update `featured.json`
 (and its `last_verified` date) when you check a case. Feed-derived deadlines are
 best-effort regex guesses: **always confirm on the official claim site.**
 

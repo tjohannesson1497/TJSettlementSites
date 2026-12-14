@@ -8,11 +8,11 @@ from datetime import date
 
 import streamlit as st
 
-from src.constants import CATEGORIES, POPULAR_TERMS, US_STATES
-from src.enrich import enrich
-from src.match import Match, Profile, score
-from src.models import Settlement, fmt_date
-from src.sources import DEFAULT_FEEDS, fetch_all_feeds, load_featured, merge
+from constants import CATEGORIES, POPULAR_TERMS, US_STATES
+from enrich import enrich
+from match import Match, Profile, score
+from models import Settlement, fmt_date
+from sources import DEFAULT_FEEDS, fetch_all_feeds, load_featured, merge
 
 st.set_page_config(page_title="Settlement Scout", page_icon="💸", layout="wide")
 

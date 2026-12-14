@@ -1,8 +1,8 @@
 from datetime import date
 
-from src.models import Settlement
-from src.parse import find_amount, find_deadline, guess_company
-from src.match import Profile, score
+from models import Settlement
+from parse import find_amount, find_deadline, guess_company
+from match import Profile, score
 
 
 def test_deadline_prefers_claim_over_optout():

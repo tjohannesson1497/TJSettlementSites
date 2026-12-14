@@ -12,7 +12,7 @@ from urllib.parse import urljoin, urlparse
 
 import requests
 
-from .parse import find_amount, find_deadline, strip_html
+from parse import find_amount, find_deadline, strip_html
 
 UA = "Mozilla/5.0 (compatible; SettlementScout/1.0; personal use)"
 _SKIP_DOMAINS = ("facebook.com", "twitter.com", "x.com", "linkedin.com", "pinterest.com",

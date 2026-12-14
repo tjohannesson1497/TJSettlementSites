@@ -7,7 +7,7 @@ from datetime import date
 
 from dateutil import parser as dateparser
 
-from .constants import CATEGORY_KEYWORDS
+from constants import CATEGORY_KEYWORDS
 
 _MONTHS = (
     r"Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|"

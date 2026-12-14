@@ -9,12 +9,12 @@ from pathlib import Path
 import feedparser
 import requests
 
-from .models import Settlement
-from .parse import (find_amount, find_deadline, guess_category, guess_company,
+from models import Settlement
+from parse import (find_amount, find_deadline, guess_category, guess_company,
                     strip_html)
 
 UA = "Mozilla/5.0 (compatible; SettlementScout/1.0; personal use)"
-FEATURED_PATH = Path(__file__).resolve().parent.parent / "data" / "featured.json"
+FEATURED_PATH = Path(__file__).resolve().parent / "featured.json"
 
 # Free public feeds. Add your own in the sidebar (or here). Feeds that fail are
 # skipped and reported in the "Feed status" panel instead of breaking the app.
